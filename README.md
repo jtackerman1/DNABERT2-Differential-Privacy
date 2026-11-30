@@ -45,7 +45,7 @@ A secondary exploratory experiment used `splice_reconstructed` for three-class s
 | Random seed | 42 |
 | GPU | NVIDIA Tesla T4 |
 | Environment | Google Colab |
-| Privacy accounting | Rényi Differential Privacy |
+| Privacy accounting | Differential Privacy |
 
 ## Experimental Results
 
